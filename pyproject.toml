@@ -5,9 +5,6 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-#    "fastrtc[stt]>=0.0.19",
-#    "kokoro-onnx>=0.4.7",
-#    "langchain==0.3.23",
     "fastrtc[stt]",
     "kokoro-onnx",
     "langchain",
