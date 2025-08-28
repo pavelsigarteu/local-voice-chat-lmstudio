@@ -9,4 +9,11 @@ dependencies = [
     "kokoro-onnx",
     "langchain",
     "langchain_openai", # for compatibilyty with LM Studio
+    "speechrecognition",
+    "pyaudio",
+    "keyboard",
+    "chatterbox-tts",
+    "peft",
+    "sounddevice",
+
 ]
